@@ -1,0 +1,10 @@
+# ignore folders
+.vscode/
+.idea/
+.claude/
+node_modules/
+
+# ignore files
+.DS_Store
+*.lock*
+justfile
